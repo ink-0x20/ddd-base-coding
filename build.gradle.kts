@@ -75,6 +75,10 @@ dependencies {
     testImplementation("org.mockito:mockito-junit-jupiter:5.23.0")
     // Source: https://mvnrepository.com/artifact/org.mockito/mockito-core
     testImplementation("org.mockito:mockito-core:5.23.0")
+    // Source: https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-webmvc-test
+    testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
+    // Source: https://mvnrepository.com/artifact/org.springframework.security/spring-security-test
+    testImplementation("org.springframework.security:spring-security-test")
 }
 
 tasks.test {

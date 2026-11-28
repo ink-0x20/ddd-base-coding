@@ -9,7 +9,7 @@ DDD設計のベースとなるコーディングです。
 ## 実行環境
 
 - コード関連
-  - Java Amazon Corretto 25.0.4
+  - Java Temurin 25
   - Spring Boot 4.1.0
   - JUnit 6.1.3
   - Mockito 5.23.0
